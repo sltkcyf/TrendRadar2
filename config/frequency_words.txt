@@ -114,9 +114,9 @@ sensational
 
 # 大模型相关资讯
 /(?<![a-z])llm(?![a-z])/ => 大模型LLM
-通义千问
-混元大模型
-星火认知
+大模型
+世界模型
+具身模型
 GPT
 Claude
 Gemini
